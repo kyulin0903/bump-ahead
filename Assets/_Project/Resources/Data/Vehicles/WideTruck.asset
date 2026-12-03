@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc44891a29c51874fb8db59f393cafa5, type: 3}
+  m_Name: WideTruck
+  m_EditorClassIdentifier: Assembly-CSharp::BumpAhead.VehicleData
+  type: 2
+  displayName: "\uB113\uC740 \uD2B8\uB7ED"
+  description: "\uAC00\uC7A5 \uB113\uC740 \uC9D0\uCE78"
+  price: 280000
+  bedWidth: 6
+  frontWall: 2.5
+  speed: 5
+  slowSpeed: 2.2
+  routeScale: 1
+  icon: {fileID: 21300000, guid: 24ff70f61c472374db3c711b75fe9a6d, type: 3}
+  cabSprite: truck_cab

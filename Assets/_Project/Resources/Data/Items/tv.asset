@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00354e6c075292b48b652cef437429d8, type: 3}
+  m_Name: tv
+  m_EditorClassIdentifier: Assembly-CSharp::BumpAhead.ItemData
+  id: tv
+  displayName: TV
+  size: {x: 1.3125, y: 1.1875}
+  mass: 1
+  friction: 0.9
+  price: 25000
+  mustStandUpright: 1
+  isCushion: 0
+  fragile: 0
+  crushLoad: 0.3
+  pressedSprite: {fileID: 21300000, guid: 90a20169f27f5164cb6d89f1a6a92fcc, type: 3}
+  round: 0
+  hitPrefab: {fileID: 2245945696574514450, guid: 18d7ee62e8e41754dbb5ec3459e1eeb4, type: 3}
+  topHeavy: 0.22
+  personality: 5
+  sprite: {fileID: 21300000, guid: b50dba477ea0c5c4f80b07ae6f8a04c9, type: 3}
+  excitedSprite: {fileID: 0}
+  tutorial: "TV\uB294 \uB118\uC5B4\uC9C0\uAC70\uB098 \uB20C\uB9AC\uBA74 \uAE68\uC9D1\uB2C8\uB2E4.\n\uC704\uC5D0\uB294
+    \uC9D0\uC744 \uC62C\uB9AC\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.\n\n\uC138\uC6CC\uC11C
+    \uC2E3\uACE0 \uB048\uC73C\uB85C \uACE0\uC815\uD558\uBA74\n\uB118\uC5B4\uC9C0\uC9C0
+    \uC54A\uAC8C \uC9C0\uD0AC \uC218 \uC788\uC2B5\uB2C8\uB2E4."

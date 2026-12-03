@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf3441daf28740747802c483ad91a56e, type: 3}
+  m_Name: Order3
+  m_EditorClassIdentifier: Assembly-CSharp::BumpAhead.OrderData
+  number: 3
+  title: "\uC544\uCE68\uD615 \uD558\uC219\uC0DD"
+  skyName: sky_day
+  roughness: 1
+  levels:
+  - minVehicle: 1
+    price: 0
+    letter: "\uC54C\uB78C\uC774 \uC790\uC8FC \uC6B8\uB9BD\uB2C8\uB2E4.\n\uC870\uC2EC\uD788
+      \uBD80\uD0C1\uB4DC\uB9BD\uB2C8\uB2E4."
+    praise: "\uC54C\uB78C\uC774 \uC870\uC6A9\uD788 \uC654\uC2B5\uB2C8\uB2E4. \uB355\uBD84\uC5D0
+      \uD479 \uC7A4\uC2B5\uB2C8\uB2E4."
+    regret: "\uAE38\uC5D0\uC11C \uC54C\uB78C\uC774 \uC6B8\uB838\uB2E4\uACE0 \uB4E4\uC5C8\uC2B5\uB2C8\uB2E4."
+    complaint: "\uC54C\uB78C\uC774 \uC624\uC9C0 \uC54A\uC544 \uB2A6\uC7A0\uC744 \uC7A4\uC2B5\uB2C8\uB2E4."
+    requiredItems:
+    - item: {fileID: 11400000, guid: 07a0716ff3c80ec478edc3ac060301bf, type: 2}
+      count: 1
+    items:
+    - item: {fileID: 11400000, guid: 07a0716ff3c80ec478edc3ac060301bf, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: ce4a0c34cdf096243b12698d11cca401, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 039ab5fa0fb96d04487a1b4eda98bd61, type: 2}
+      count: 1
+    requests: 04000000
+    fee: 50000
+    duration: 34
+    timeline:
+    - time: 7
+      hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
+    - time: 15
+      hazard: {fileID: 11400000, guid: f3d617f1703f16c489f5acda2947b8c9, type: 2}
+    - time: 27
+      hazard: {fileID: 11400000, guid: e09d0c190a05684458471f5db8896c0a, type: 2}
+  - minVehicle: 1
+    price: 60000
+    letter: "\uB0C9\uC7A5\uACE0\uC640 \uAE08\uBD95\uC5B4\uB3C4\n\uBD80\uD0C1\uB4DC\uB9BD\uB2C8\uB2E4."
+    praise: "\uC544\uCE68 \uC900\uBE44\uAC00 \uD3B8\uD574\uC84C\uC2B5\uB2C8\uB2E4.
+      \uACE0\uB9D9\uC2B5\uB2C8\uB2E4."
+    regret: "\uC9D0\uC740 \uC654\uB294\uB370 \uBD80\uD0C1\uB4DC\uB9B0 \uC810\uC774
+      \uC544\uC27D\uC2B5\uB2C8\uB2E4."
+    complaint: "\uC9D0\uC774 \uB35C \uC640\uC11C \uC544\uCE68\uC744 \uAC78\uB800\uC2B5\uB2C8\uB2E4."
+    requiredItems:
+    - item: {fileID: 11400000, guid: 07a0716ff3c80ec478edc3ac060301bf, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 72ee1d191c3bb2b4cb5274a9de78253a, type: 2}
+      count: 1
+    items:
+    - item: {fileID: 11400000, guid: 07a0716ff3c80ec478edc3ac060301bf, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 72ee1d191c3bb2b4cb5274a9de78253a, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 194f3af33f9fc604faa3fab9db9854e3, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 039ab5fa0fb96d04487a1b4eda98bd61, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
+      count: 2
+    - item: {fileID: 11400000, guid: ce4a0c34cdf096243b12698d11cca401, type: 2}
+      count: 1
+    requests: 0400000000000000
+    fee: 95000
+    duration: 48
+    timeline:
+    - time: 7
+      hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
+    - time: 15
+      hazard: {fileID: 11400000, guid: f3d617f1703f16c489f5acda2947b8c9, type: 2}
+    - time: 27
+      hazard: {fileID: 11400000, guid: e09d0c190a05684458471f5db8896c0a, type: 2}
+    - time: 35
+      hazard: {fileID: 11400000, guid: f3d617f1703f16c489f5acda2947b8c9, type: 2}
+    - time: 42
+      hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
+  - minVehicle: 2
+    price: 120000
+    letter: "\uD558\uC219\uC9D1 \uC9D0\uC744 \uC804\uBD80\n\uC62E\uACA8 \uC8FC\uC138\uC694."
+    praise: "\uD558\uC219\uC0DD\uB4E4\uC774 \uBAA8\uB450 \uB9CC\uC871\uD569\uB2C8\uB2E4.
+      \uB610 \uB9E1\uAE30\uACA0\uC2B5\uB2C8\uB2E4."
+    regret: "\uC9D0\uC740 \uB2E4 \uC654\uC9C0\uB9CC \uC544\uCE68\uBD80\uD130 \uC18C\uB780\uC2A4\uB7EC\uC6E0\uC2B5\uB2C8\uB2E4."
+    complaint: "\uD558\uC219\uC0DD \uC9D0\uC774 \uBE60\uC84C\uC2B5\uB2C8\uB2E4. \uACE4\uB780\uD569\uB2C8\uB2E4."
+    requiredItems:
+    - item: {fileID: 11400000, guid: 07a0716ff3c80ec478edc3ac060301bf, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 72ee1d191c3bb2b4cb5274a9de78253a, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 5083fc9eed1a7ee43a561fc5d5169f5c, type: 2}
+      count: 1
+    items:
+    - item: {fileID: 11400000, guid: 07a0716ff3c80ec478edc3ac060301bf, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 72ee1d191c3bb2b4cb5274a9de78253a, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 5083fc9eed1a7ee43a561fc5d5169f5c, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 194f3af33f9fc604faa3fab9db9854e3, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 3e17b5e609d4c7e4dacd5e38489ce68e, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 039ab5fa0fb96d04487a1b4eda98bd61, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
+      count: 2
+    - item: {fileID: 11400000, guid: ce4a0c34cdf096243b12698d11cca401, type: 2}
+      count: 2
+    requests: 0400000000000000
+    fee: 250000
+    duration: 56
+    timeline:
+    - time: 7
+      hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
+    - time: 15
+      hazard: {fileID: 11400000, guid: f3d617f1703f16c489f5acda2947b8c9, type: 2}
+    - time: 25
+      hazard: {fileID: 11400000, guid: e09d0c190a05684458471f5db8896c0a, type: 2}
+    - time: 33
+      hazard: {fileID: 11400000, guid: f3d617f1703f16c489f5acda2947b8c9, type: 2}
+    - time: 42
+      hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
+    - time: 50
+      hazard: {fileID: 11400000, guid: e09d0c190a05684458471f5db8896c0a, type: 2}
