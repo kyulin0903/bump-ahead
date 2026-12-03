@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00354e6c075292b48b652cef437429d8, type: 3}
+  m_Name: alarm
+  m_EditorClassIdentifier: Assembly-CSharp::BumpAhead.ItemData
+  id: alarm
+  displayName: "\uC54C\uB78C"
+  size: {x: 0.59375, y: 0.6875}
+  mass: 0.5
+  friction: 0.7
+  price: 10000
+  mustStandUpright: 0
+  isCushion: 0
+  fragile: 0
+  crushLoad: 0
+  pressedSprite: {fileID: 0}
+  round: 0
+  hitPrefab: {fileID: 2846575342511700846, guid: 8d4c6e52a79ebd5489b2d2fe3180f545, type: 3}
+  topHeavy: 0
+  personality: 2
+  sprite: {fileID: 21300000, guid: 7f1049b663058cb499f40c96c6b8c7c2, type: 3}
+  excitedSprite: {fileID: 21300000, guid: a743c96ab08656e4691e8c9297a7f0dd, type: 3}
+  tutorial: "\uC54C\uB78C\uC740 \uD754\uB4E4\uB9B0 \uB4A4 \uC6B8\uB9BD\uB2C8\uB2E4.\n\uB204\uB974\uACE0
+    \uC788\uAC70\uB098 \uB9E4\uD2B8\uB9AC\uC2A4\uC5D0 \uB2FF\uAC8C \uD569\uB2C8\uB2E4."

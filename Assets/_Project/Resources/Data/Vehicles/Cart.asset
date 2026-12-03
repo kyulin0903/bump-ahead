@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc44891a29c51874fb8db59f393cafa5, type: 3}
+  m_Name: Cart
+  m_EditorClassIdentifier: Assembly-CSharp::BumpAhead.VehicleData
+  type: 0
+  displayName: "\uC190\uC218\uB808"
+  description: "\uC881\uC740 \uC9D0\uCE78"
+  price: 150000
+  bedWidth: 3.6
+  frontWall: 1.1
+  speed: 1.7
+  slowSpeed: 0.748
+  routeScale: 0.8
+  icon: {fileID: 21300000, guid: 4c3e1320791cf474089344465c820920, type: 3}
+  cabSprite: 

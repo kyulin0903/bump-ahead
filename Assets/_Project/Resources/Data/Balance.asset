@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4909abd0cf6032f43aaf8be6de22b723, type: 3}
+  m_Name: Balance
+  m_EditorClassIdentifier: Assembly-CSharp::BumpAhead.BalanceData
+  bumpHeight: 0.27
+  bumpTilt: 4.5
+  bumpTime: 0.24
+  brakeAccel: 10.5
+  brakeTime: 0.55
+  brakeTilt: 3.5
+  restartAccel: 8.5
+  restartTime: 0.5
+  uphillAngle: 6.5
+  uphillAccel: 5
+  uphillTime: 6
+  gravelLength: 4.5
+  gravelStep: 0.24
+  gravelHeight: 0.16
+  gravelTilt: 3.2
+  gravelHop: 1.1
+  hopMassExponent: 0.6
+  gravelCue: 1.2
+  jostleHeight: 0.07
+  jostleInterval: 2.2
+  strapStiffness: 70
+  strapDamping: 9
+  strapMaxAccel: 32
+  strapSlipDistance: 1.2
+  breakSpeed: 8.2
+  crushDelay: 1.2
+  gripMax: 50
+  gripBaseDrain: 12
+  gripMassDrain: 4
+  gripRecoverPerSecond: 11
+  gripLockTime: 1
+  dragThreshold: 0.2
+  holdForce: 18
+  dragForce: 12
+  handMaxForce: 24
+  heavyMass: 3
+  heavyMaxForce: 40
+  startDebt: 150000
+  hospitalBill: 1000000
+  gloveDrain: 0.7
+  paceStep: 1
+  bedFriction: 0.8
+  matFriction: 1.3
+  slowDelay: 0.2
+  slowDuration: 3
+  slowTimeCost: 2
+  brakeCue: 0.7
+  houseSettle: 1.8
+  pressureGrace: 3
+  paddingImpact: 1.3
+  paddingCrush: 1.6
+  alarmFirst: 14
+  alarmInterval: 21
+  requestBonus: 10000
+  timeBonusMax: 10000
+  timeBonusPerSecond: 1000
+  rescueBonus: 3000
+  forecastTime: 3

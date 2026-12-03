@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e9fa95ec9e251546856c241bd99992d, type: 3}
+  m_Name: Gloves
+  m_EditorClassIdentifier: Assembly-CSharp::BumpAhead.UpgradeData
+  type: 3
+  displayName: "\uC791\uC5C5 \uC7A5\uAC11"
+  description: "\uC190\uD798 \uC18C\uBAA8 \uAC10\uC18C"
+  price: 40000
+  max: 1
+  icon: {fileID: 21300000, guid: 8399d4385414f23449335f6338e5f3c1, type: 3}

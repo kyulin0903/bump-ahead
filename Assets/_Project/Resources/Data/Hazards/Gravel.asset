@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf20f48122dac5d4f93914eb6639fda3, type: 3}
+  m_Name: Gravel
+  m_EditorClassIdentifier: Assembly-CSharp::BumpAhead.HazardData
+  type: 3
+  displayName: "\uC790\uAC08\uAE38"
+  slowFactor: 0.55
+  icon: {fileID: 21300000, guid: c8491520ab0ab4644826718e9425d867, type: 3}
+  tutorial: "\uC790\uAC08\uAE38\uC5D0\uC11C\uB294 \uC9D0\uC774 \uACC4\uC18D \uB35C\uCEF9\uAC70\uB9BD\uB2C8\uB2E4.\n\uAC10\uC18D\uD558\uBA74
+    \uB35C \uD754\uB4E4\uB9BD\uB2C8\uB2E4."
