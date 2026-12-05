@@ -34,19 +34,21 @@ MonoBehaviour:
     - item: {fileID: 11400000, guid: 2a98ff21be954454a83478278b5bc930, type: 2}
       count: 1
     - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
+      count: 2
+    - item: {fileID: 11400000, guid: ce4a0c34cdf096243b12698d11cca401, type: 2}
       count: 1
     requests: 06000000
     fee: 70000
-    duration: 36
+    duration: 18
     timeline:
-    - time: 7
+    - time: 4
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 17
+    - time: 9
       hazard: {fileID: 11400000, guid: e09d0c190a05684458471f5db8896c0a, type: 2}
-    - time: 27
+    - time: 14
       hazard: {fileID: 11400000, guid: f3d617f1703f16c489f5acda2947b8c9, type: 2}
   - minVehicle: 2
-    price: 80000
+    price: 60000
     letter: "\uAE08\uBD95\uC5B4\uB3C4 \uAC19\uC774 \uAC11\uB2C8\uB2E4.\n\uC790\uAC08\uAE38
       \uC8FC\uC758 \uBC14\uB78D\uB2C8\uB2E4."
     praise: "TV \uC606\uC5D0 \uC5B4\uD56D\uC744 \uB193\uC558\uC2B5\uB2C8\uB2E4. \uB9C8\uC74C\uC5D0
@@ -71,23 +73,23 @@ MonoBehaviour:
     - item: {fileID: 11400000, guid: 58ffce2213bb42e44b16f4449684da02, type: 2}
       count: 1
     - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
-      count: 2
+      count: 3
     requests: 0600000000000000
     fee: 120000
-    duration: 50
+    duration: 38
     timeline:
-    - time: 7
+    - time: 5
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 18
+    - time: 14
       hazard: {fileID: 11400000, guid: e09d0c190a05684458471f5db8896c0a, type: 2}
-    - time: 29
+    - time: 22
       hazard: {fileID: 11400000, guid: 3c15877e283a2bb488b3b5093e02e9c5, type: 2}
-    - time: 38
+    - time: 29
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 45
+    - time: 34
       hazard: {fileID: 11400000, guid: e09d0c190a05684458471f5db8896c0a, type: 2}
   - minVehicle: 2
-    price: 150000
+    price: 110000
     letter: "\uC0B4\uB9BC\uC744 \uBAA8\uB450 \uC62E\uAE41\uB2C8\uB2E4.\nTV\uB294
       \uAF2D \uBD80\uD0C1\uB4DC\uB9BD\uB2C8\uB2E4."
     praise: "\uC2E0\uD63C\uC0B4\uB9BC\uC774 \uBAA8\uB450 \uC654\uC2B5\uB2C8\uB2E4.
@@ -121,7 +123,7 @@ MonoBehaviour:
     - item: {fileID: 11400000, guid: 72ee1d191c3bb2b4cb5274a9de78253a, type: 2}
       count: 1
     - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
-      count: 2
+      count: 3
     requests: 0600000000000000
     fee: 250000
     duration: 60

@@ -75,6 +75,7 @@ namespace BumpAhead
             if (parts.Contains("five")) yield return FiveTest();
             if (parts.Contains("screens")) yield return ScreenTest();
             if (parts.Contains("shop")) yield return ShopTest();
+            if (parts.Contains("multi")) yield return MultiTest();
             if (parts.Contains("story")) yield return StoryTest();
             if (parts.Contains("carry")) yield return CarryTest();
             if (parts.Contains("fix")) yield return FixTest();
@@ -711,6 +712,30 @@ namespace BumpAhead
             yield return null;
             GameInput.ScriptedAccept = false;
             yield return Wait(0.2f);
+        }
+
+        // 적재 제한 2건 안내: 칭호 장면 다음에 한 번만 표시
+        IEnumerator MultiTest()
+        {
+            Career.NewGame();
+            Career.DevClearDebt();
+            Career.AddReputation(60);
+            SceneManager.LoadScene(SceneNames.StageSelect);
+            yield return Wait(0.8f);
+            log.AppendLine($"multi: title story={Shown("Town")} guide={Shown("MultiGuide")}");
+            yield return Accept();
+            yield return Wait(0.3f);
+            log.AppendLine($"multi: after title guide={Shown("MultiGuide")}");
+            yield return Shot("multi_guide");
+            yield return Accept();
+            log.AppendLine($"multi: after enter guide={Shown("MultiGuide")} seen={PlayerPrefs.GetInt(Career.TutorialKey("multi"), 0)}");
+            // 두 자리 숫자에서도 테두리가 글자에 맞는지 확인
+            var screen = FindFirstObjectByType<StageSelectScreen>();
+            screen.startLabel.text = "창고에서 적재  10/12";
+            BoardDialogs.MultiGuide(screen.canvasRoot, screen.startLabel, () => { });
+            yield return Wait(0.3f);
+            yield return Shot("multi_guide_wide");
+            Flush();
         }
 
         static bool Shown(string name) => GameObject.Find(name) != null;

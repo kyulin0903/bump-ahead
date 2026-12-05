@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace BumpAhead
 {
@@ -165,6 +166,36 @@ namespace BumpAhead
             if (step == 0) UIKit.Button(root, "다음", 740, 364, 200, 60, Next, "ui_green", 32);
             else UIKit.Button(root, "확인", 740, 364, 200, 60, Done, "ui_green", 32);
             EscClose.Add(root, Done, step == 0 ? Next : Done);
+        }
+
+        // 적재 제한이 2건 이상이 되면 한 번 안내
+        public static void MultiGuide(Transform canvas, Text startLabel, Action done)
+        {
+            var root = Dialogs.Shade(canvas, "MultiGuide", 0.25f);
+            // 창고에서 적재 버튼 안의 '0/2' 부분만 감싸는 테두리
+            // 글자 폭을 재서 자리를 정하므로 숫자가 두 자리가 되어도 맞음
+            var generator = startLabel.cachedTextGeneratorForLayout;
+            var settings = startLabel.GetGenerationSettings(Vector2.zero);
+            float Width(string value) => generator.GetPreferredWidth(value, settings) / startLabel.pixelsPerUnit;
+            string full = startLabel.text;
+            float end = 840f + Width(full) / 2f + 8f;
+            float start = end - Width(full.Substring(full.LastIndexOf(' ') + 1)) - 16f;
+            UIKit.Box(root, start, 842, end - start, 4, UIKit.Gold);
+            UIKit.Box(root, start, 890, end - start, 4, UIKit.Gold);
+            UIKit.Box(root, start, 842, 4, 52, UIKit.Gold);
+            UIKit.Box(root, end - 4, 842, 4, 52, UIKit.Gold);
+            UIKit.Panel(root, 440, 300, 800, 232, "ui_paper");
+            string text = Array.Find(GameDatabase.Instance.tutorials, page => page.key == "multi").text;
+            UIKit.Label(root, text, 470, 320, 740, 120, 32, UIKit.Ink, TextAnchor.MiddleCenter);
+            void Done()
+            {
+                PlayerPrefs.SetInt(Career.TutorialKey("multi"), 1);
+                PlayerPrefs.Save();
+                Close(root.gameObject);
+                done();
+            }
+            UIKit.Button(root, "확인", 740, 450, 200, 60, Done, "ui_green", 32);
+            EscClose.Add(root, Done, Done);
         }
 
         static void GearCards(GameDatabase db, Transform root, BuyRow buyButton)

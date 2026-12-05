@@ -42,6 +42,8 @@ namespace BumpAhead
                     Career.SeeTitle();
                     ShowStory();
                 });
+            else if (Career.MaxOrders >= 2 && PlayerPrefs.GetInt(Career.TutorialKey("multi"), 0) == 0)
+                BoardDialogs.MultiGuide(canvas, startLabel, ShowStory);
             else if (Career.LetterDue)
                 StoryDialogs.Letter(canvas, () =>
                 {

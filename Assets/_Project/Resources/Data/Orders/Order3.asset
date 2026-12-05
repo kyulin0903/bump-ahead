@@ -35,18 +35,20 @@ MonoBehaviour:
       count: 1
     - item: {fileID: 11400000, guid: 039ab5fa0fb96d04487a1b4eda98bd61, type: 2}
       count: 1
+    - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
+      count: 2
     requests: 04000000
     fee: 50000
-    duration: 34
+    duration: 17
     timeline:
-    - time: 7
+    - time: 4
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 15
+    - time: 8
       hazard: {fileID: 11400000, guid: f3d617f1703f16c489f5acda2947b8c9, type: 2}
-    - time: 27
+    - time: 14
       hazard: {fileID: 11400000, guid: e09d0c190a05684458471f5db8896c0a, type: 2}
   - minVehicle: 1
-    price: 60000
+    price: 45000
     letter: "\uB0C9\uC7A5\uACE0\uC640 \uAE08\uBD95\uC5B4\uB3C4\n\uBD80\uD0C1\uB4DC\uB9BD\uB2C8\uB2E4."
     praise: "\uC544\uCE68 \uC900\uBE44\uAC00 \uD3B8\uD574\uC84C\uC2B5\uB2C8\uB2E4.
       \uACE0\uB9D9\uC2B5\uB2C8\uB2E4."
@@ -68,25 +70,25 @@ MonoBehaviour:
     - item: {fileID: 11400000, guid: 039ab5fa0fb96d04487a1b4eda98bd61, type: 2}
       count: 1
     - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
-      count: 2
+      count: 3
     - item: {fileID: 11400000, guid: ce4a0c34cdf096243b12698d11cca401, type: 2}
       count: 1
     requests: 0400000000000000
     fee: 95000
-    duration: 48
+    duration: 36
     timeline:
-    - time: 7
+    - time: 5
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 15
+    - time: 11
       hazard: {fileID: 11400000, guid: f3d617f1703f16c489f5acda2947b8c9, type: 2}
-    - time: 27
+    - time: 20
       hazard: {fileID: 11400000, guid: e09d0c190a05684458471f5db8896c0a, type: 2}
-    - time: 35
+    - time: 26
       hazard: {fileID: 11400000, guid: f3d617f1703f16c489f5acda2947b8c9, type: 2}
-    - time: 42
+    - time: 32
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
   - minVehicle: 2
-    price: 120000
+    price: 90000
     letter: "\uD558\uC219\uC9D1 \uC9D0\uC744 \uC804\uBD80\n\uC62E\uACA8 \uC8FC\uC138\uC694."
     praise: "\uD558\uC219\uC0DD\uB4E4\uC774 \uBAA8\uB450 \uB9CC\uC871\uD569\uB2C8\uB2E4.
       \uB610 \uB9E1\uAE30\uACA0\uC2B5\uB2C8\uB2E4."
@@ -113,7 +115,7 @@ MonoBehaviour:
     - item: {fileID: 11400000, guid: 039ab5fa0fb96d04487a1b4eda98bd61, type: 2}
       count: 1
     - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
-      count: 2
+      count: 3
     - item: {fileID: 11400000, guid: ce4a0c34cdf096243b12698d11cca401, type: 2}
       count: 2
     requests: 0400000000000000

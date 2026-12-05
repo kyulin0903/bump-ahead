@@ -58,7 +58,7 @@ namespace BumpAhead
         public float heavyMaxForce = 40f;
 
         [Header("빚과 장비")]
-        public int startDebt = 150000;
+        public int startDebt = 100000;
         public int hospitalBill = 1000000;
         public float gloveDrain = 0.7f;
         // 배속 1단계마다 늘어나는 이동 속도 배율, 위험 앞에서 1배로 돌아오는 시간과 위험 직후 1배로 두는 시간(경로 시간 기준)

@@ -33,21 +33,23 @@ MonoBehaviour:
     - item: {fileID: 11400000, guid: 194f3af33f9fc604faa3fab9db9854e3, type: 2}
       count: 1
     - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
-      count: 1
+      count: 2
     - item: {fileID: 11400000, guid: ce4a0c34cdf096243b12698d11cca401, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 039ab5fa0fb96d04487a1b4eda98bd61, type: 2}
       count: 1
     requests: 00000000
     fee: 30000
-    duration: 30
+    duration: 15
     timeline:
+    - time: 4
+      hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
     - time: 8
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 16
-      hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 24
+    - time: 12
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
   - minVehicle: 0
-    price: 40000
+    price: 30000
     letter: "\uAE08\uBD95\uC5B4 \uC6A9\uD488\uB3C4\n\uD568\uAED8 \uC62E\uACA8 \uC8FC\uC138\uC694."
     praise: "\uC5B4\uD56D\uC744 \uC0C8\uB85C \uAFB8\uBA84\uC2B5\uB2C8\uB2E4. \uB2E4\uC74C\uC740
       \uC9D1 \uC804\uCCB4\uC785\uB2C8\uB2E4."
@@ -66,23 +68,23 @@ MonoBehaviour:
     - item: {fileID: 11400000, guid: ce4a0c34cdf096243b12698d11cca401, type: 2}
       count: 2
     - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
-      count: 2
+      count: 3
     - item: {fileID: 11400000, guid: 039ab5fa0fb96d04487a1b4eda98bd61, type: 2}
       count: 1
     requests: 0000000005000000
     fee: 70000
-    duration: 44
+    duration: 33
     timeline:
-    - time: 8
+    - time: 6
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 18
+    - time: 14
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 28
+    - time: 21
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
-    - time: 38
+    - time: 29
       hazard: {fileID: 11400000, guid: 2eb18a94ff885ab48816a6d716342eba, type: 2}
   - minVehicle: 1
-    price: 90000
+    price: 70000
     letter: "\uC774\uBC88\uC5D0\uB294 \uC9D1\uC744\n\uD1B5\uC9F8\uB85C \uC62E\uAE41\uB2C8\uB2E4."
     praise: "\uC0C8\uC9D1 \uC815\uB9AC\uAC00 \uB05D\uB0AC\uC2B5\uB2C8\uB2E4. \uAE08\uBD95\uC5B4\uB3C4
       \uD3B8\uD574 \uBCF4\uC785\uB2C8\uB2E4."

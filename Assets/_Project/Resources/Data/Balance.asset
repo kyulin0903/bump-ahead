@@ -49,7 +49,7 @@ MonoBehaviour:
   handMaxForce: 24
   heavyMass: 3
   heavyMaxForce: 40
-  startDebt: 150000
+  startDebt: 100000
   hospitalBill: 1000000
   gloveDrain: 0.7
   paceStep: 1
