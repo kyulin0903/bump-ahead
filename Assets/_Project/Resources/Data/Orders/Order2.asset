@@ -115,7 +115,7 @@ MonoBehaviour:
     - item: {fileID: 11400000, guid: 039ab5fa0fb96d04487a1b4eda98bd61, type: 2}
       count: 1
     - item: {fileID: 11400000, guid: f31a11cdbc8b43149ac82fb375494d6d, type: 2}
-      count: 2
+      count: 3
     - item: {fileID: 11400000, guid: ce4a0c34cdf096243b12698d11cca401, type: 2}
       count: 1
     requests: 0100000003000000

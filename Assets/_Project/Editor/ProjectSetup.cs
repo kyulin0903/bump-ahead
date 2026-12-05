@@ -338,7 +338,7 @@ namespace BumpAhead.EditorTools
                     "fishbowl box_l", "box_l box_s*2 mattress box_s", "6:B 14:B 21:B 29:B",
                     RequestType.FishTopFree, RequestType.FishCushion),
                 Plan(Small, 70000, 180000, 52, "이번에는 집을\n통째로 옮깁니다.",
-                    "fishbowl box_l fridge", "wardrobe box_l box_s*2 mattress", "8:B 17:S 27:B 36:U 46:B",
+                    "fishbowl box_l fridge", "wardrobe box_l box_s*2 mattress box_s", "8:B 17:S 27:B 36:U 46:B",
                     RequestType.FishTopFree, RequestType.FishCushion));
             var o2 = Order(2, "고양이 집", "sky_noon", 0.85f,
                 Plan(Cart, 0, 36000, 16, "고양이가 겁이 많습니다.\n조심히 부탁드립니다.",
@@ -347,7 +347,7 @@ namespace BumpAhead.EditorTools
                     "catbox fishbowl", "box_s*2 box_l mattress box_s", "6:B 13:S 20:B 28:S",
                     RequestType.NoStartle, RequestType.FishCatApart),
                 Plan(Small, 70000, 190000, 54, "큰 가구가 많습니다.\n고양이를 부탁드립니다.",
-                    "catbox fishbowl wardrobe", "fridge mattress box_s*2 box_l", "8:B 17:S 27:B 36:U 44:S 48:B",
+                    "catbox fishbowl wardrobe", "fridge mattress box_s*2 box_l box_s", "8:B 17:S 27:B 36:U 44:S 48:B",
                     RequestType.NoStartle, RequestType.FishCatApart));
             var o3 = Order(3, "아침형 하숙생", "sky_day", 1f,
                 Plan(Small, 0, 50000, 17, "알람이 자주 울립니다.\n조심히 부탁드립니다.",
