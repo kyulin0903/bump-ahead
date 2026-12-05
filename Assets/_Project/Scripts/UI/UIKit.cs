@@ -183,6 +183,8 @@ namespace BumpAhead
             button.onClick.AddListener(() =>
             {
                 Sfx.Play(Sound.Click);
+                // 눌린 버튼이 선택으로 남으면 Enter, Space가 같은 버튼을 다시 누름
+                if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(null);
                 onClick();
             });
             if (!string.IsNullOrEmpty(text))

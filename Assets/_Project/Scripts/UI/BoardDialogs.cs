@@ -147,9 +147,9 @@ namespace BumpAhead
             UIKit.Box(root, x + 475, 106, 6, 74, UIKit.Gold);
             UIKit.Panel(root, 440, 214, 800, 232, "ui_paper");
             string text = step == 0
-                ? "'탈것과 장비'\n운행 장비를 삽니다."
-                : "'의뢰 단계'\n올리면 의뢰의 짐이 늘고 보수가 커집니다.\n짐이 적거나 보수를 더 받고 싶을 때 올립니다.";
-            UIKit.Label(root, text, 470, 234, 740, 120, 32, UIKit.Ink, TextAnchor.MiddleCenter);
+                ? "'탈것과 장비'\n트럭으로 바꾸면 짐칸이 넓어지고,\n끈과 감속 같은 장비는 주행에 도움이 됩니다."
+                : "'의뢰 단계'\n의뢰의 단계를 올리면 짐이 늘고 보수가 커집니다.\n더 많이 벌려면 이 탭에서 단계를 올립니다.";
+            UIKit.Label(root, text, 470, 234, 740, 120, 28, UIKit.Ink, TextAnchor.MiddleCenter);
             void Done()
             {
                 PlayerPrefs.SetInt(Career.TutorialKey("shop"), 1);

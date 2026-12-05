@@ -311,7 +311,6 @@ namespace BumpAhead
                     float x = left + i * (width + 6f);
                     var slot = new Slot { Owner = contract, Data = data, View = view };
                     slot.Back = UIKit.Panel(host, x, top, width, height, "ui_slot");
-                    if (contract.Plan.RequiredCount(data) > 0) slot.Glow = BuildRequiredMark(slot.Back.transform, width, height, two);
                     if (two)
                     {
                         slot.Icon = UIKit.CenteredIcon(host, data.sprite, x + 8, top + 8, width - 38, height - 16);
@@ -323,6 +322,8 @@ namespace BumpAhead
                         UIKit.Label(host, data.displayName, x - 4, top + 66, width + 8, 24, width >= 100 ? 20 : 16, null, TextAnchor.MiddleCenter);
                         slot.Count = UIKit.Label(host, "", x, top + 90, width, 22, 20, UIKit.Mint, TextAnchor.MiddleCenter);
                     }
+                    // 그림과 글자 위에 그려야 이름표가 가려지지 않음
+                    if (contract.Plan.RequiredCount(data) > 0) slot.Glow = BuildRequiredMark(host, x, top, width, height);
                     var owner = contract;
                     slot.Back.gameObject.name = $"Slot{contract.Index}_{data.id}";
                     slot.Back.gameObject.AddComponent<PressHandler>().Pressed = () => flow.Loading.BeginFromYard(owner, data);
@@ -332,16 +333,16 @@ namespace BumpAhead
 
         }
 
-        // 꼭 실어야 하는 짐: 칸에 은은한 금빛 테두리를 두르고 주황색 '필수' 이름표를 붙임(그림과 겹치지 않는 자리)
-        static CanvasGroup BuildRequiredMark(Transform slot, float width, float height, bool compact)
+        // 꼭 실어야 하는 짐: 칸에 은은한 금빛 테두리를 두르고 주황색 '필수' 이름표를 붙임(그림 위에 겹쳐 그림)
+        static CanvasGroup BuildRequiredMark(Transform host, float x, float y, float width, float height)
         {
-            var frame = UIKit.Group(slot, "Required", 0, 0, width, height);
+            var frame = UIKit.Group(host, "Required", x, y, width, height);
             var edge = new Color(1f, 0.82f, 0.32f, 1f);
             UIKit.Box(frame, 0, 0, width, 4, edge);
             UIKit.Box(frame, 0, height - 4, width, 4, edge);
             UIKit.Box(frame, 0, 0, 4, height, edge);
             UIKit.Box(frame, width - 4, 0, 4, height, edge);
-            // 오른쪽 위 모서리 안쪽(그림 가장자리 바깥)
+            // 오른쪽 위 모서리 안쪽
             float tagX = width - 40;
             float tagY = 4;
             var tag = UIKit.Panel(frame, tagX, tagY, 36, 20, "ui_orange", false);
