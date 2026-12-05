@@ -186,10 +186,10 @@ namespace BumpAhead
 
         void Change(Transform root, float y, string name, string before, string after)
         {
-            UIKit.Label(root, name, 520, y, 260, 40, 32);
-            UIKit.Label(root, before, 760, y, 160, 40, 32, UIKit.Soft, TextAnchor.MiddleRight);
-            UIKit.Label(root, "→", 930, y, 60, 40, 32, UIKit.Gold, TextAnchor.MiddleCenter);
-            var label = UIKit.Label(root, after, 1000, y, 160, 40, 32, UIKit.Mint);
+            UIKit.Label(root, name, 565, y, 260, 40, 32);
+            UIKit.Label(root, before, 805, y, 160, 40, 32, UIKit.Soft, TextAnchor.MiddleRight);
+            UIKit.Label(root, "→", 975, y, 60, 40, 32, UIKit.Gold, TextAnchor.MiddleCenter);
+            var label = UIKit.Label(root, after, 1045, y, 160, 40, 32, UIKit.Mint);
             Reveal(label.rectTransform, 0.6f);
         }
 
