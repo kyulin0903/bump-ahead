@@ -52,11 +52,12 @@ namespace BumpAhead
             var root = Scene(canvas, "cut_hospital",
                 $"빚을 모두 갚았습니다. 상점이 열렸습니다.\n다음 목표: 아내의 병원비 {GameDatabase.Instance.balance.hospitalBill:N0}원",
                 "확인", done);
-            EscClose.Add(root.transform, () =>
+            Action ok = () =>
             {
                 Close(root);
                 done();
-            });
+            };
+            EscClose.Add(root.transform, ok, ok);
         }
 
         public static void Ending(Transform canvas, Action done)
@@ -74,10 +75,16 @@ namespace BumpAhead
         delegate void BuyRow(float x, float y, string blocked, Func<bool> buy, Func<Action<Transform>> result);
 
         static bool orderTab;
+        static bool guideOrders;
 
         public static GameObject Shop(Transform canvas, Action changed)
         {
             var db = GameDatabase.Instance;
+            // 첫 방문 안내는 두 탭을 차례로 보여 주므로 안내 중에는 탭을 직접 바꾼다
+            bool guide = PlayerPrefs.GetInt(Career.TutorialKey("shop"), 0) == 0;
+            int step = guideOrders ? 1 : 0;
+            if (guide) orderTab = guideOrders;
+            guideOrders = false;
             var root = Dialogs.Shade(canvas, "Shop", 0.7f);
             UIKit.Panel(root, 330, 24, 1020, 896);
             UIKit.Label(root, "상점", 360, 40, 240, 60, 48, UIKit.Gold);
@@ -125,23 +132,23 @@ namespace BumpAhead
             }
             UIKit.Button(root, "닫기", 720, 842, 240, 62, () => Close(root.gameObject), "ui_orange", 32);
             EscClose.Add(root, () => Close(root.gameObject));
-            if (PlayerPrefs.GetInt(Career.TutorialKey("shop"), 0) == 0) ShopGuide(db, root);
+            if (guide) ShopGuide(root, step, changed);
             return root.gameObject;
         }
 
-        // 상점 첫 방문 안내
-        static void ShopGuide(GameDatabase db, Transform shop)
+        // 상점 첫 방문 안내: 탈것과 장비 탭, 의뢰 단계 탭을 차례로 보여 줌
+        static void ShopGuide(Transform shop, int step, Action changed)
         {
             var root = Dialogs.Shade(shop, "ShopGuide", 0.25f);
-            foreach (float x in new[] { 360f, 845f })
-            {
-                UIKit.Box(root, x - 6, 106, 487, 6, UIKit.Gold);
-                UIKit.Box(root, x - 6, 174, 487, 6, UIKit.Gold);
-                UIKit.Box(root, x - 6, 106, 6, 74, UIKit.Gold);
-                UIKit.Box(root, x + 475, 106, 6, 74, UIKit.Gold);
-            }
+            float x = step == 0 ? 360f : 845f;
+            UIKit.Box(root, x - 6, 106, 487, 6, UIKit.Gold);
+            UIKit.Box(root, x - 6, 174, 487, 6, UIKit.Gold);
+            UIKit.Box(root, x - 6, 106, 6, 74, UIKit.Gold);
+            UIKit.Box(root, x + 475, 106, 6, 74, UIKit.Gold);
             UIKit.Panel(root, 440, 214, 800, 232, "ui_paper");
-            string text = Array.Find(db.tutorials, page => page.key == "shop").text;
+            string text = step == 0
+                ? "'탈것과 장비'\n운행 장비를 삽니다."
+                : "'의뢰 단계'\n올리면 의뢰의 짐이 늘고 보수가 커집니다.\n짐이 적거나 보수를 더 받고 싶을 때 올립니다.";
             UIKit.Label(root, text, 470, 234, 740, 120, 32, UIKit.Ink, TextAnchor.MiddleCenter);
             void Done()
             {
@@ -149,8 +156,15 @@ namespace BumpAhead
                 PlayerPrefs.Save();
                 Close(root.gameObject);
             }
-            UIKit.Button(root, "확인", 740, 364, 200, 60, Done, "ui_green", 32);
-            EscClose.Add(root, Done);
+            void Next()
+            {
+                guideOrders = true;
+                Close(shop.gameObject);
+                Shop(shop.parent, changed);
+            }
+            if (step == 0) UIKit.Button(root, "다음", 740, 364, 200, 60, Next, "ui_green", 32);
+            else UIKit.Button(root, "확인", 740, 364, 200, 60, Done, "ui_green", 32);
+            EscClose.Add(root, Done, step == 0 ? Next : Done);
         }
 
         static void GearCards(GameDatabase db, Transform root, BuyRow buyButton)

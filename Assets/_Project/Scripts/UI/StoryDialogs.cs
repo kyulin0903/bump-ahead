@@ -57,7 +57,7 @@ namespace BumpAhead
                 done();
             }
             UIKit.Button(root, "확인", 690, 794, 300, 80, Close, "ui_green", 32).name = "StoryOk";
-            EscClose.Add(root, Close);
+            EscClose.Add(root, Close, Close);
         }
     }
 }

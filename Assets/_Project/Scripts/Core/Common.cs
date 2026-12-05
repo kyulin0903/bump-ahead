@@ -113,6 +113,10 @@ namespace BumpAhead
         public static bool ScriptedEscape;
         public static bool Escape => Scripted ? ScriptedEscape : Input.GetKeyDown(KeyCode.Escape);
 
+        public static bool ScriptedAccept;
+        public static bool Accept => Scripted ? ScriptedAccept
+            : Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter) || Input.GetKeyDown(KeyCode.Space);
+
         public static bool Down => Scripted ? ScriptedDown : Input.GetMouseButtonDown(0);
         public static bool Held => Scripted ? ScriptedHeld : Input.GetMouseButton(0);
         public static bool Up => Scripted ? ScriptedUp : Input.GetMouseButtonUp(0);

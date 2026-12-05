@@ -159,7 +159,7 @@ namespace BumpAhead
             var button = UIKit.Button(root, "확인", 720, 776, 240, 70, Close, "ui_green", 32);
             button.name = "UpgradeOk";
             popup.ok = (RectTransform)button.transform;
-            EscClose.Add(shade, Close);
+            EscClose.Add(shade, Close, Close);
             for (int i = 0; i < 26; i++)
             {
                 var star = UIKit.Icon(shade, Art.Get("icon_star"), 820, 108, 34, 34).rectTransform;

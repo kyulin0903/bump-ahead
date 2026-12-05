@@ -705,6 +705,14 @@ namespace BumpAhead
             yield return Wait(0.2f);
         }
 
+        IEnumerator Accept()
+        {
+            GameInput.Scripted = GameInput.ScriptedAccept = true;
+            yield return null;
+            GameInput.ScriptedAccept = false;
+            yield return Wait(0.2f);
+        }
+
         static bool Shown(string name) => GameObject.Find(name) != null;
 
         // 상점 안내, ESC 닫기, 구매 결과 확인
@@ -719,7 +727,13 @@ namespace BumpAhead
             Click("상점");
             yield return Wait(0.3f);
             yield return Shot("shop_guide");
-            yield return Escape();
+            yield return Accept();
+            yield return Shot("shop_guide_orders");
+            log.AppendLine($"shop: guide step2 guide={Shown("ShopGuide")} shop={Shown("Shop")}");
+            yield return Accept();
+            log.AppendLine($"shop: enter guide={Shown("ShopGuide")} seen={PlayerPrefs.GetInt(Career.TutorialKey("shop"), 0)}");
+            Click("탈것과 장비");
+            yield return Wait(0.3f);
             log.AppendLine($"shop: after esc guide={Shown("ShopGuide")} shop={Shown("Shop")}");
             Click("구매");
             yield return Wait(0.45f);
